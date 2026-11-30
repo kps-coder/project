@@ -542,6 +542,23 @@ const arko_sub_tab = {
   },
 };
 
+const arkoHeadNotice = {
+  init() {
+    this.arkoHeadNotiClose();
+  },
+
+  arkoHeadNotiClose() {
+    const headerNoticeWrap = document.querySelector('.header-notice');
+    const btnHeaderNotiClose = document.querySelector('.header-notice__btn');
+
+    if (!headerNoticeWrap || !btnHeaderNotiClose) return;
+
+    btnHeaderNotiClose.addEventListener('click', () => {
+      headerNoticeWrap.style.display = 'none';
+    });
+  }
+};
+
 
 
 // 초기 이벤트
@@ -549,6 +566,7 @@ window.addEventListener("DOMContentLoaded", () => {
   headerCtrl.init();
   arko_mobile_gnb.init();
   arko_sub_tab.init();
+  arkoHeadNotice.init();
 });
 
 // 스크롤 이벤트
