@@ -54,26 +54,6 @@
   background: no-repeat center bottom;
 }
 
-.main-visual-img {
-  position: absolute;
-  z-index: -1;
-  width: 100%;
-  height: 655px;
-  background: no-repeat center bottom;
-}
-
-@media (width:768px) {
-  .main-visual-img {
-    height: 300px;
-    background: no-repeat center bottom / 100%;
-  }
-}
-@media (max-width:767px) {
-  .main-visual-img {
-    height: 421px;
-    background: no-repeat center / cover;
-  }
-}
 
 .arko-main-head .inner {
   padding-block: var(--arko-main-head-padding-block);
@@ -115,6 +95,7 @@
   color: #09102ACC;
 }
 
+
 @media (max-width:768px) {
   .arko-main-head {
     --arko-main-head-padding-block: 3rem;
@@ -125,6 +106,31 @@
 
   .h1-main em::after {
     display: none;
+  }
+}
+
+.main-visual-img {
+  position: absolute;
+  z-index: -1;
+  width: 100%;
+  height: 655px;
+  background: no-repeat center bottom;
+}
+
+@media (width:768px){
+  .main-visual-img {
+    height: 300px;
+    background: no-repeat center bottom / 100%;
+  }
+}
+@media (max-width:767px) {
+  .main-visual-img {
+    height: 421px;
+    background: no-repeat center / cover;
+  }
+
+  .h1-main > span {
+    display: block;
   }
 }
 
