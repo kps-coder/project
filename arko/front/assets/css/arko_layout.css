@@ -360,7 +360,7 @@
 
   .sitemap-mobile-menu {
     display: flex;
-    gap:12px;
+    gap:var(--arko-contents-gap-xsmall);
   }
 
   .sitemap-mobile-menu > li {
