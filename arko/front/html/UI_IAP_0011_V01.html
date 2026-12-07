@@ -35,6 +35,12 @@
       <div class="contents">
         <!-- 컨텐츠 영역 -->
         <section class="arko-main-head">
+          <!-- pc 전용 bg 이미지 -->
+          <div class="main-visual-img pc-only" style="background-image: url(../assets/img/main/main_visual.png);"></div>
+
+          <!-- 모바일 전용 bg 이미지 -->
+          <div class="main-visual-img mob-only" style="background-image: url(../assets/img/main/main_visual_m.png);"></div>
+
           <div class="inner">
             <h1 class="h1-main">
               <span>예술의 시간을 <em>기</em><em>록</em>하고,</span> 
@@ -572,7 +578,34 @@
                   </li>
                 </ul>
               </div>
+              <div class="main-cscenter__link">
+                <i class="svg-icon ico-m-guide"></i>
+                <dl>
+                  <dt>기증자료 안내</dt>
+                  <dd>
+                    <p>소중한 예술의 기록을 미래로 이어갑니다.</p>
+                    <div class="btns">
+                      <a href="#n" class="krds-btn small primary radius">
+                        VIEW MORE
+                        <i class="svg-icon ico-more"></i>
+                      </a>
+                    </div>                    
+                  </dd>
+                </dl>
+              </div>
             </div>
+          </div>
+        </section>
+        <section class="arko-main-network">
+          <div class="inner">
+            <h2 class="h2-title">공연예술아카이브 네트워크 참여기관 K-PAAN</h2>
+            <ul>
+              <li><a href="https://www.iha.go.kr/k-paan/" target="_blank" title="새창"><img src="../assets/img/main/perform_link.jpg" alt="공연문화예술 아카이브 네트워크"></a></li>
+              <li><a href="https://archive.gugak.go.kr/" target="_blank" title="새창"><img src="../assets/img/main/gugak_link.jpg" alt="국립국악원 국악아카이브"></a></li>
+              <li><a href="https://archive.ntok.go.kr/" target="_blank" title="새창"><img src="../assets/img/main/starstage_link.jpg" alt="공연문화예술아카이브플랫폼 별별스테이지"></a></li>
+              <li><a href="https://www.iha.go.kr/" target="_blank" title="새창"><img src="../assets/img/main/heritage_link.jpg" alt="국립무형유산원 무형유산 디지털 아카이브"></a></li>
+              <li><a href="http://archive.acc.go.kr/" target="_blank" title="새창"><img src="../assets/img/main/acc_link.jpg" alt="국립아시아문화전당 아시아문화 아카이브"></a></li>
+            </ul>
           </div>
         </section>
       </div>
@@ -643,7 +676,7 @@
   <script src="../assets/js/arko-ui-script.js"></script> <!-- arko 전용 ui 스크립트 -->
 
   <script>
-    krds_modal.openModal('modalMainNoti');
+    //krds_modal.openModal('modalMainNoti');
     
     let menuSwiper = undefined;
     function menuSwiperInit() {

@@ -51,8 +51,34 @@
   --arko-main-head-padding-block: 9.3rem;
   --arko-main-head-desc-font-size: 2.8rem;
 
+  background: no-repeat center bottom;
+}
+
+.main-visual-img {
+  position: absolute;
+  z-index: -1;
+  width: 100%;
+  height: 655px;
+  background: no-repeat center bottom;
+}
+
+@media (width:768px) {
+  .main-visual-img {
+    height: 300px;
+    background: no-repeat center bottom / 100%;
+  }
+}
+@media (max-width:767px) {
+  .main-visual-img {
+    height: 421px;
+    background: no-repeat center / cover;
+  }
+}
+
+.arko-main-head .inner {
   padding-block: var(--arko-main-head-padding-block);
 }
+
 .arko-main-sec {
   padding-block: var(--arko-main-section-padding-block);
 }
@@ -60,8 +86,7 @@
 .h1-main {
   color: var(--arko-primary-color);
   text-align: center;
-  font-size: var(--arko-main-h1-size);
-  
+  font-size: var(--arko-main-h1-size);  
 }
 
 .h1-main > span {
@@ -105,6 +130,7 @@
 
 /* 통합검색영역 */
 .arko-main-search {
+  position: relative;
   margin-bottom: var(--arko-main-section-padding-block);
 }
 .arko-main-search .inner {
@@ -119,6 +145,7 @@
   border: 1px solid var(--arko-line-color-etc);
   border-radius: 1.5rem;
   box-shadow: 0px 0px 30px 10px #00000033;
+  background-color: #fff;
 }
 
 @media (max-width:768px) {
@@ -773,7 +800,7 @@
 }
 .main-notice-list__link.important .notice-badge {
   color: #fff;
-  background-color: #AA8B6F;
+  background-color: var(--arko-brand-color);
 }
 
 .swiper-notice {
@@ -839,14 +866,15 @@
 /* 안내, 지원센터 */
 .main-cscenter-conts {
   display: flex;
+  flex-wrap: wrap;
   column-gap: var(--arko-contents-gap-extra-large);
 }
 .main-cscenter__contact {
-  flex:0 0 31%;
+  flex:0 0 29rem;
   padding: var(--arko-contents-gap-large) var(--arko-contents-gap-medium);
   color: #fff;
   border-radius: 15px;
-  background-color: #AA8B6F;
+  background-color: var(--arko-brand-color);
 }
 
 .main-cscenter__contact .svg-icon {
@@ -901,12 +929,52 @@
   font-weight: 500;
 }
 
+.main-cscenter__link {
+  position: relative;
+  flex :0 0 27rem;
+  display: flex;
+  gap: 1.2rem;
+  padding: var(--arko-contents-gap-large) var(--arko-contents-gap-medium);
+  border-radius: 15px;
+  background-color: #F5EFE4;
+}
+
+.main-cscenter__link .svg-icon {
+  flex: 0 0 30px;
+  margin-top:5px;
+  background-color: var(--arko-brand-color-text);
+}
+.main-cscenter__link dl {
+  flex: 1;
+}
+.main-cscenter__link dl > dt {
+  margin-bottom: var(--arko-contents-gap-small);
+  color: var(--arko-brand-color-text);
+}
+.main-cscenter__link dl > dd {
+  display: flex;
+  flex-direction: column;
+  gap: var(--arko-contents-gap-large);
+}
+@media (max-width:1400px) and (min-width:1024px) {
+  .main-cscenter__link {
+    flex: 0 0 100%;
+    margin-top: var(--arko-contents-gap-extra-large);
+  }
+  .main-cscenter__link dl > dd {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
 @media (max-width:1023px) and (min-width:768px) {
   .main-cscenter-conts {
     flex-direction: column;
     row-gap: 4rem;
   }
-
+  .main-cscenter-conts > div {
+    flex:0 0 auto;
+  }
   .main-cscenter__contact > ul {
     display: flex;
   }
@@ -918,12 +986,20 @@
     padding-left: var(--arko-contents-gap-large);
     border-left: 1px solid rgba(255, 255, 255, .3);
   }
+  .main-cscenter__link dl > dd {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
 }
 
 @media (max-width:767px) {
   .main-cscenter-conts {
     flex-direction: column;
     row-gap: 4rem;
+  }
+  .main-cscenter-conts > div {
+    flex:0 0 auto;
   }
   .main-cscenter__operation > ul {
     flex-direction: column;
@@ -934,5 +1010,62 @@
     border: 0;
     padding-top: var(--arko-contents-gap-large);
     border-top: 1px solid var(--arko-line-color-etc);
+  }
+}
+
+.arko-main-network {
+  --main-network-padding: 3.1rem;
+  
+  padding-block: var(--main-network-padding);
+  background-color: #F6F5F3;
+}
+
+.arko-main-network .inner {
+  display: flex;
+  gap: var(--arko-contents-gap-extra-large);
+}
+
+.arko-main-network .h2-title {
+  flex: 0 0 20rem;
+  margin-bottom:0;
+  font-size: 1.9rem;
+  color: var(--arko-brand-color-text);
+}
+
+.arko-main-network ul {
+  flex: 1;
+  display: flex;
+  gap: var(--arko-contents-gap-small);
+  justify-content: space-between;
+}
+.arko-main-network ul > li {
+  flex: 1;
+}
+.arko-main-network ul > li > a {
+  display: block;
+}
+@media (max-width:1024px) {
+  .arko-main-network {
+    --main-network-padding: 2.5rem;    
+  }
+  .arko-main-network .inner {
+    flex-direction: column;
+  }
+  .arko-main-network .h2-title {
+    flex: 0 0 auto;
+  }
+}
+
+@media (max-width:600px) {
+  .arko-main-network .h2-title {
+    letter-spacing: -3%;
+    text-align: center;
+  }
+  .arko-main-network ul {
+    flex-direction: column;    
+  }
+  .arko-main-network ul > li {
+    width: 200px;
+    margin:0 auto;
   }
 }

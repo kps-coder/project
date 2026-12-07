@@ -561,7 +561,7 @@
 .arko-breadcrumb  .krds-breadcrumb-wrap .breadcrumb li a.txt {
   text-decoration: none;
   font-size: 1.6rem;
-  color: #808080;
+  /* color: #808080; */
 }.arko-breadcrumb  .krds-breadcrumb-wrap .breadcrumb .home .txt::before {
   display: none;
 }
