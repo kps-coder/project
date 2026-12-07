@@ -664,7 +664,14 @@
 }
 
 .arko-tel {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--arko-contents-gap-small);
   margin-bottom:10px;
+}
+.arko-tel a {
+  vertical-align: top;
+  text-decoration: underline;
 }
 
 .arko-foot-body .inner {
