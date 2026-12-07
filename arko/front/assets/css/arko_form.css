@@ -134,6 +134,9 @@
   font-size: var(--arko-input-xlarge-font-size);
   font-weight: 400;
 }
+.arko-search-area .sch-input .krds-input.xlarge:focus {
+  border-color: var(--krds-input--color-border-active);
+}
 .arko-search-area .sch-input .krds-input.xlarge::placeholder {
   color: var(--arko-placeholder-font-color);
 }
@@ -402,6 +405,11 @@
   border: 1px solid var(--arko-primary-color);
   border-radius: var(--arko-border-radius-default) 0 0 var(--arko-border-radius-default);
 }
+.search-sm > input:focus {
+  border-color: #256ef4;
+  outline:1px solid #256ef4;
+}
+
 
 .search-sm > button {
   flex: 0 0 var(--arko-search-sm-button-width);
