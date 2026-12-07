@@ -8,10 +8,11 @@
 
 .integrated-search .krds-tag-wrap {
   margin-top: var(--arko-contents-gap-medium);
-  margin-bottom: var(--arko-contents-gap-xlarge);
+  /* margin-bottom: var(--arko-contents-gap-xlarge); */
 }
 
 .integrated-search .arko-search-area {
+  padding-bottom:var(--arko-contents-gap-xlarge);
   border-bottom: 1px solid var(--arko-line-color-etc);
 }
 .integrated-search .sch-detail__row {
@@ -34,7 +35,7 @@
   }
   .integrated-search .sch-detail {
     display: none;
-    margin-block:var(--arko-contents-gap-xlarge);
+    margin-top:var(--arko-contents-gap-xlarge);
     padding:var(--arko-contents-gap-extra-large);
     border-radius: var(--arko-border-radius-default);
     background-color: var(--arko-background-color);
