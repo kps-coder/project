@@ -77,7 +77,6 @@
                     </tr>
                     <tr>
                       <th scope="row">
-                        <span class="required-mark">*</span> 
                         <label for="dasinputURL">링크URL</label>
                       </th>
                       <td>
@@ -87,9 +86,21 @@
                     <tr>
                       <th scope="row">
                         <span class="required-mark">*</span> 
-                        <label for="dasInputName">이미지</label>
+                        <label for="dasInputPcImage">PC이미지</label>
                       </th>
                       <td>
+                        <div class="attach-file" style="display: none;">
+                          <div class="file-find">
+                            <input type="file" id="dasfileFind" hidden>
+                            <label for="dasfileFind">
+                              <i class="ico22-clip"></i>                          
+                            </label>                              
+                          </div>
+                          <dl>
+                            <dt>이미지 파일을 드래그 하거나 클릭하여 파일을 선택하세요.</dt>
+                            <dd>권장 사이즈 : 1920*780px / 파일형식 : JPG, PNG / 최대용량 : 5MB</dd>
+                          </dl>
+                        </div>
                         <div class="image-preview">
                           <div class="image-preview__img">
                             <img src="../assets/img/img_sample.png" alt="">
@@ -113,11 +124,128 @@
                                 <span class="das-badge-doc img">PNG</span>
                               </dd>
                             </dl>
+                            <button type="button" class="btn-text-danger">삭제</button>
                           </div>
                         </div>
                         <div class="noti-box">
                           <i class="ico14-noti"></i>
                           <p>권장 이미지 크기 : 1920*780px / 파일형식 : JPG, PNG / 최대용량 : 5MB</p>
+                        </div>
+                        <div class="image-alt-input">
+                          <dl>
+                            <dt>이미지 대체 텍스트</dt>
+                            <dd>
+                              <input type="text" class="das-input-text block">
+                            </dd>
+                          </dl>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <th scope="row">
+                        <span class="required-mark">*</span> 
+                        <label for="dasInputTabImage">태블릿 이미지</label>
+                      </th>
+                      <td>
+                        <div class="attach-file" style="display: none;">
+                          <div class="file-find">
+                            <input type="file" id="dasfileFind" hidden>
+                            <label for="dasfileFind">
+                              <i class="ico22-clip"></i>                          
+                            </label>                              
+                          </div>
+                          <dl>
+                            <dt>이미지 파일을 드래그 하거나 클릭하여 파일을 선택하세요.</dt>
+                            <dd>권장 사이즈 : 1920*780px / 파일형식 : JPG, PNG / 최대용량 : 5MB</dd>
+                          </dl>
+                        </div>
+                        <div class="image-preview">
+                          <div class="image-preview__img">
+                            <img src="../assets/img/img_sample.png" alt="">
+                          </div>
+                          <div class="image-preview__info">
+                            <dl>
+                              <dt>파일명</dt>
+                              <dd>hero_20260901.png</dd>
+                            </dl>
+                            <dl>
+                              <dt>이미지 크기</dt>
+                              <dd>1920 * 780 px</dd>
+                            </dl>
+                            <dl>
+                              <dt>파일 용량</dt>
+                              <dd>1.24 MB</dd>
+                            </dl>
+                            <dl>
+                              <dt>파일 형식</dt>
+                              <dd>
+                                <span class="das-badge-doc img">PNG</span>
+                              </dd>
+                            </dl>
+                            <button type="button" class="btn-text-danger">삭제</button>
+                          </div>
+                        </div>
+                        <div class="noti-box">
+                          <i class="ico14-noti"></i>
+                          <p>권장 이미지 크기 : 1536*1024px / 파일형식 : JPG, PNG / 최대용량 : 5MB</p>
+                        </div>
+                        <div class="image-alt-input">
+                          <dl>
+                            <dt>이미지 대체 텍스트</dt>
+                            <dd>
+                              <input type="text" class="das-input-text block">
+                            </dd>
+                          </dl>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <th scope="row">
+                        <span class="required-mark">*</span> 
+                        <label for="dasInputMobImage">모바일 이미지</label>
+                      </th>
+                      <td>
+                        <div class="attach-file" style="display: none;">
+                          <div class="file-find">
+                            <input type="file" id="dasfileFind" hidden>
+                            <label for="dasfileFind">
+                              <i class="ico22-clip"></i>                          
+                            </label>                              
+                          </div>
+                          <dl>
+                            <dt>이미지 파일을 드래그 하거나 클릭하여 파일을 선택하세요.</dt>
+                            <dd>권장 사이즈 : 1920*780px / 파일형식 : JPG, PNG / 최대용량 : 5MB</dd>
+                          </dl>
+                        </div>
+                        <div class="image-preview">
+                          <div class="image-preview__img">
+                            <img src="../assets/img/img_sample.png" alt="">
+                          </div>
+                          <div class="image-preview__info">
+                            <dl>
+                              <dt>파일명</dt>
+                              <dd>hero_20260901.png</dd>
+                            </dl>
+                            <dl>
+                              <dt>이미지 크기</dt>
+                              <dd>1920 * 780 px</dd>
+                            </dl>
+                            <dl>
+                              <dt>파일 용량</dt>
+                              <dd>1.24 MB</dd>
+                            </dl>
+                            <dl>
+                              <dt>파일 형식</dt>
+                              <dd>
+                                <span class="das-badge-doc img">PNG</span>
+                              </dd>
+                            </dl>
+                            <button type="button" class="btn-text-danger">삭제</button>
+                          </div>
+                        </div>
+                        <div class="noti-box">
+                          <i class="ico14-noti"></i>
+                          <p>권장 이미지 크기 : 824*1200px / 파일형식 : JPG, PNG / 최대용량 : 5MB</p>
                         </div>
                         <div class="image-alt-input">
                           <dl>
@@ -145,8 +273,6 @@
                       <col style="width: auto;">
                       <col style="width: 120px;">
                       <col style="width: auto;">
-                      <col style="width: 120px;">
-                      <col style="width: auto;">
                     </colgroup>
                     <tbody>
                       <tr>
@@ -154,7 +280,7 @@
                           <span class="required-mark">*</span>
                           <label for="dasRadio1">상태</label>
                         </th>
-                        <td colspan="5">
+                        <td colspan="3">
                           <span class="das-radio">
                             <input type="radio" name="dasRadio1" id="dasRadio1" checked>
                             <label for="dasRadio1">공개</label>
@@ -166,32 +292,6 @@
                         </td>
                       </tr>
                       <tr>
-                        <th scope="row">
-                          <span class="required-mark">*</span>
-                          <label for="dasInputRanking">공개순서</label>
-                        </th>
-                        <td colspan="5">
-                          <input type="text" class="das-input-text" id="dasInputRanking" value="1">
-                        </td>
-                      </tr>
-                      <tr>
-                        <th scope="row">
-                          <span class="required-mark">*</span>
-                          <label for="dasInputDate1">게시기간</label>
-                        </th>
-                        <td colspan="5">
-                          <input type="text" class="das-input-date" id="dasInputDate1" value="2026-08-01">
-                          ~
-                          <input type="text" class="das-input-date" id="dasInputDate2" value="2026-08-01">
-                          <span class="das-checkbox ml-medium">
-                            <input type="checkbox" name="dasCheckbox1" id="dasCheckbox1">
-                            <label for="dasCheckbox1">상시</label>
-                          </span>   
-                        </td>
-                      </tr>
-                      <tr>
-                        <th scope="row">등록일</th>
-                        <td>2026-08-23</td>
                         <th scope="row">수정일</th>
                         <td>2026-08-23</td>
                         <th scope="row">수정자</th>
@@ -205,7 +305,6 @@
               <div class="das-cta-btns">
                 <div class="left">
                   <button type="button" class="btn-cta-default"><i class="ico14-prev"></i>목록</button>
-                  <button type="button" class="btn-cta-default">다시쓰기</button>
                   <button type="button" class="btn-cta-primary"><i class="ico14-save"></i>저장</button>
                 </div>
               </div>
