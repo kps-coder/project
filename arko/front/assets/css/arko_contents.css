@@ -3587,7 +3587,7 @@ dl.video-recording-noti > dd > small {
   position: relative;
   display: block;
   width: 200%;
-  height: 8vw;
+  height: 6vw;
   overflow: hidden;
   animation: marquee 10s linear infinite;
 }
@@ -3595,7 +3595,7 @@ dl.video-recording-noti > dd > small {
 .arko-top-code .marquee {
   float: left;
   width: 100%;
-  height: 8vw;
+  height: 6vw;
   background: url(../img/mypage/barcode_marquee.png) repeat-x transparent center/contain;
 }
 
