@@ -51,6 +51,7 @@
   --arko-main-head-padding-block: 9.3rem;
   --arko-main-head-desc-font-size: 2.8rem;
 
+  position: relative;
   background: no-repeat center bottom;
 }
 
@@ -111,22 +112,17 @@
 
 .main-visual-img {
   position: absolute;
+  top:0;
+  bottom: -28.6rem;
   z-index: -1;
   width: 100%;
-  height: 655px;
   background: no-repeat center bottom;
 }
 
-@media (width:768px){
-  .main-visual-img {
-    height: 300px;
-    background: no-repeat center bottom / 100%;
-  }
-}
 @media (max-width:767px) {
   .main-visual-img {
-    height: 421px;
-    background: no-repeat center / cover;
+    bottom: -23rem;
+    background: no-repeat center bottom / cover;
   }
 
   .h1-main > span {
