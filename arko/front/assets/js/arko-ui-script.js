@@ -559,6 +559,38 @@ const arkoHeadNotice = {
   }
 };
 
+// top btn
+const topBtnSet = {
+  init() {
+    const topBtn = document.querySelector('.btn-top');
+    const footer = document.querySelector('footer');
+
+    if (!topBtn) return;
+
+    // TOP 버튼 클릭
+    topBtn.addEventListener('click', function () {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    });
+
+    if (!footer) return;
+
+    // 스크롤 시 footer 체크
+    window.addEventListener('scroll', () => {
+      const topBtnRect = topBtn.getBoundingClientRect();
+      const footerRect = footer.getBoundingClientRect();
+
+      if (topBtnRect.bottom >= footerRect.top) {
+        topBtn.classList.add('white');
+      } else {
+        topBtn.classList.remove('white');
+      }
+    });
+  }
+};
+
 
 
 // 초기 이벤트
@@ -567,11 +599,12 @@ window.addEventListener("DOMContentLoaded", () => {
   arko_mobile_gnb.init();
   arko_sub_tab.init();
   arkoHeadNotice.init();
+  topBtnSet.init();
 });
 
 // 스크롤 이벤트
 window.addEventListener("scroll", () => {
-
+  
 });
 
 // 리사이즈 이벤트

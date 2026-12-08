@@ -665,8 +665,8 @@
 
 .arko-tel {
   display: flex;
-  flex-wrap: wrap;
-  gap: var(--arko-contents-gap-small);
+  flex-direction: column;
+  gap: 10px;
   margin-bottom:10px;
 }
 .arko-tel a {
