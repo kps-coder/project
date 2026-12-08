@@ -3569,3 +3569,59 @@ dl.video-recording-noti > dd > small {
   }
 }
 
+/* 모바일 회원증 */
+.arko-top-code {
+  position: relative;
+  width: 89.58vw;
+  height: 100vw;
+  max-width: 100%;
+  max-height: 100%;
+  background-color: rgb(255, 255, 255);
+  margin: 0px auto;
+  overflow: hidden;
+  border: 1px solid #dddddd;
+  border-radius: 12px;
+}
+
+.arko-top-code .arko-marquee {
+  position: relative;
+  display: block;
+  width: 200%;
+  height: 8vw;
+  overflow: hidden;
+  animation: marquee 10s linear infinite;
+}
+
+.arko-top-code .marquee {
+  float: left;
+  width: 100%;
+  height: 8vw;
+  background: url(../img/mypage/barcode_marquee.png) repeat-x transparent center/contain;
+}
+
+.arko-top-code .barcodeimage {
+  margin: 5.8vw auto;
+  width: 50vw;
+  height: 50vw;
+  overflow: hidden;
+  background: url(../img/mypage/img_barcode.svg) no-repeat center / contain;
+}
+
+.arko-top-code .barcode_wrap {
+  padding: 0;
+  width: fit-content;
+  margin: 0 auto;
+  height: 18.75vw;
+}
+
+/*Barcode*/
+@keyframes marquee {
+    0% {
+        left: 0;
+    }
+    100% {
+        left: -100%;
+    }
+}
+
+
