@@ -197,16 +197,18 @@ window.addEventListener('DOMContentLoaded', function() {
           <div class="sitemap-head">
             <div class="sitemap-logo"><span class="sr-only">아르코예술기록원</span></div>
             <!-- 로그인 전 -->
-            <ul class="sitemap-mobile-menu">
+            <!-- <ul class="sitemap-mobile-menu">
               <li><button type="button">로그인</button></li>
               <li><button type="button">회원가입</button></li>
-            </ul>
-
-            <!-- 로그인 후 -->
-            <!-- <ul class="sitemap-mobile-menu">
-              <li><button type="button">모바일 회원증</button></li>
-              <li><button type="button">로그아웃</button></li>
             </ul> -->
+
+            <!-- 20261207 SB v1.1 버튼추가 -->
+            <!-- 로그인 후 -->
+            <ul class="sitemap-mobile-menu">
+              <li><button type="button">모바일 회원증</button></li>
+              <li><button type="button">마이페이지</button></li>
+              <li><button type="button">로그아웃</button></li>
+            </ul>
           </div>         
 
           <!-- 20261124 메뉴 변경 -->
@@ -346,21 +348,23 @@ window.addEventListener('DOMContentLoaded', function() {
               <span class="notice-date">2026.03.27</span>
             </dd>
           </dl>
-          <button type="button" class="header-notice__btn"><span class="sr-only">닫기</span></button>
+          <!-- 20261209 [감리웹접근성] 링크 텍스트 추가 -->
+          <button type="button" class="header-notice__btn"><span class="sr-only">공지 닫기</span></button>
         </div>
       </div>
 
       <!-- 통합검색 -->
       <div class="header-integrated">
         <div class="inner">
+          <!-- 20261209 [감리웹접근성] 링크 텍스트 추가 -->
           <div class="sch-input">
-            <input type="text" class="krds-input medium" id="headSearchWrdTotal" placeholder="키워드를 입력하세요.">
+            <input type="text" class="krds-input medium" id="headSearchWrdTotal" placeholder="키워드를 입력하세요." title="통합검색 검색어">
             <button type="button" class="krds-btn icon xlarge ico-search" id="btn-search-total">
               <span class="sr-only">검색</span>
               <i class="svg-icon ico-sch"></i>
             </button>
           </div>
-          <button type="button" class="btn-head-search-close"></button>
+          <button type="button" class="btn-head-search-close"><span class="sr-only">통합검색 닫기</span></button>
         </div>        
       </div>
     </header><!-- // header -->`;
@@ -418,8 +422,9 @@ window.addEventListener('DOMContentLoaded', function() {
             </div> -->
             
             <!-- 20261111 v0.86 리스트 수정 -->
+            <!-- 20261209 [감리웹접근성] title 수정 -->
             <div class="foot-select">
-              <select title="패밀리 사이트" id="familySite">
+              <select title="패밀리 사이트-새 창 제공" id="familySite">
                 <option value="">패밀리 사이트</option>
                 <option value="https://www.arko.or.kr/main/arko">한국문화예술위원회</option>
                 <option value="https://www.arko.or.kr/arthouse/">예술가의집</option>

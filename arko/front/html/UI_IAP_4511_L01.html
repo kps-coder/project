@@ -65,14 +65,15 @@
                       <div class="form-tit">
                         <label for="sort_1" class="sr-only">정렬기준</label>
                       </div>
-                      <select id="sort_1" class="krds-form-select medium" title="선택" style="width: 10rem;">
+                      <!-- 20261209 [감리웹접근성] 25p title 수정 -->
+                      <select id="sort_1" class="krds-form-select medium" title="검색 구분" style="width: 10rem;">
                         <option value="">제목</option>
                         <option value="">내용</option>
                       </select>
                     </div>
                     <div class="search-sm">
                       <!-- 20261130 결함 #1182 title 추가 -->
-                      <input type="text" id="recordedInterview" title="키워드검색">
+                      <input type="text" id="recordedInterview" title="공지사항 검색어">
                       <button type="button">검색</button>
                     </div>
                   </div>
@@ -89,54 +90,94 @@
                     <span class="td-notice-file">첨부파일</span>    
                   </div>
                   <!-- 공지사항 상단 고정인 경우 .notice-head-fixed 추가 -->
+                  <!-- 20261209 [감리웹접근성] 11p 대체레이블 추가 -->
                   <div class="tr notice-head-fixed">
                     <span class="td-notice-badge">
+                      <b class="sr-only">유형</b>
                       <em class="notice-badge">공지</em>
                     </span>                    
-                    <a href="#n" class="td-notice-subject al">한국예술디지털아카이브(DA-Arts) 디지털 기록물 열람 서비스 변경 안내</a>
-                    <span class="td-notice-date">2026-06-23</span>
+                    <a href="#n" class="td-notice-subject al">
+                      <b class="sr-only">제목</b>
+                      한국예술디지털아카이브(DA-Arts) 디지털 기록물 열람 서비스 변경 안내
+                    </a>
+                    <span class="td-notice-date">
+                      <b class="sr-only">작성일</b> 2026-06-23
+                    </span>
                     <span class="td-notice-file">
+                      <b class="sr-only">첨부파일</b>
                       <i class="svg-icon ico-clip"></i>
                       <em class="sr-only">첨부파일 포함</em>
                     </span>      
                   </div>
                   <div class="tr notice-head-fixed">
                     <span class="td-notice-badge">
+                      <b class="sr-only">유형</b>
                       <em class="notice-badge">공지</em>
                     </span>                    
-                    <a href="#n" class="td-notice-subject al">2025년 소장기록물 목록과 개요(ver.2) 배포 안내</a>
-                    <span class="td-notice-date">2026-06-23</span>
+                    <a href="#n" class="td-notice-subject al">
+                      <b class="sr-only">제목</b>
+                      한국예술디지털아카이브(DA-Arts) 디지털 기록물 열람 서비스 변경 안내
+                    </a>
+                    <span class="td-notice-date">
+                      <b class="sr-only">작성일</b> 2026-06-23
+                    </span>
                     <span class="td-notice-file">
+                      <b class="sr-only">첨부파일</b>
                       <i class="svg-icon ico-clip"></i>
                       <em class="sr-only">첨부파일 포함</em>
                     </span>      
                   </div>
                   <div class="tr">
                     <span class="td-notice-badge">
+                      <b class="sr-only">유형</b>
                       <em class="notice-badge">교육</em>
                     </span> 
-                    <a href="#n" class="td-notice-subject al">한국예술디지털아카이브(DA-Arts) 디지털 기록물 열람 서비스 변경 안내</a>
-                    <span class="td-notice-date">2026-06-23</span>
+                    <a href="#n" class="td-notice-subject al">
+                      <b class="sr-only">제목</b>
+                      한국예술디지털아카이브(DA-Arts) 디지털 기록물 열람 서비스 변경 안내
+                    </a>
+                    <span class="td-notice-date">
+                      <b class="sr-only">작성일</b> 2026-06-23
+                    </span>
                     <span class="td-notice-file">
+                      <b class="sr-only">첨부파일</b>
                       <i class="svg-icon ico-clip"></i>
                       <em class="sr-only">첨부파일 포함</em>
                     </span>      
                   </div>
                   <div class="tr">
                     <span class="td-notice-badge">
-                      <em class="notice-badge">행사</em>
+                      <b class="sr-only">유형</b>
+                      <em class="notice-badge">교육</em>
                     </span> 
-                    <a href="#n" class="td-notice-subject al">한국예술디지털아카이브(DA-Arts) 디지털 기록물 열람 서비스 변경 안내</a>
-                    <span class="td-notice-date">2026-06-23</span>
-                    <span class="td-notice-file"></span>      
+                    <a href="#n" class="td-notice-subject al">
+                      <b class="sr-only">제목</b>
+                      한국예술디지털아카이브(DA-Arts) 디지털 기록물 열람 서비스 변경 안내
+                    </a>
+                    <span class="td-notice-date">
+                      <b class="sr-only">작성일</b> 2026-06-23
+                    </span>
+                    <span class="td-notice-file">
+                      <b class="sr-only">첨부파일</b>
+                      <em class="sr-only">첨부파일 없음</em>
+                    </span>      
                   </div>
                   <div class="tr">
                     <span class="td-notice-badge">
-                      <em class="notice-badge">공지</em>
+                      <b class="sr-only">유형</b>
+                      <em class="notice-badge">교육</em>
                     </span> 
-                    <a href="#n" class="td-notice-subject al">개편에 따른 누리집 서비스 임시중단 안내(2.3 19:00~21:00)</a>
-                    <span class="td-notice-date">2026-06-23</span>
-                    <span class="td-notice-file"></span>      
+                    <a href="#n" class="td-notice-subject al">
+                      <b class="sr-only">제목</b>
+                      한국예술디지털아카이브(DA-Arts) 디지털 기록물 열람 서비스 변경 안내
+                    </a>
+                    <span class="td-notice-date">
+                      <b class="sr-only">작성일</b> 2026-06-23
+                    </span>
+                    <span class="td-notice-file">
+                      <b class="sr-only">첨부파일</b>
+                      <em class="sr-only">첨부파일 없음</em>
+                    </span>      
                   </div>
                 </div>
                 

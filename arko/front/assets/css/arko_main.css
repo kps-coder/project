@@ -1060,7 +1060,7 @@
 
 @media (max-width:600px) {
   .arko-main-network .h2-title {
-    letter-spacing: -3%;
+    letter-spacing: -0.03em;
     text-align: center;
   }
   .arko-main-network ul {

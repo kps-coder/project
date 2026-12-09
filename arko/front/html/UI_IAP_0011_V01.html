@@ -12,10 +12,11 @@
   <meta name="description" content="아르코예술기록원, 한국예술디지털아카이브, 한국근현대예술사 구술채록사업, 공연영상화사업, 예술 아카이빙 교육사업, 원 테이블">
 
   <!-- css -->
-  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-gov-dynamic-subset.min.css" />
+  <!-- 20261209 [감리웹접근성] 30p krds 제공 소스이지만 html 오류로 as="style" 삭제 -->
+  <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-gov-dynamic-subset.min.css">
 
   <link rel="stylesheet" href="../assets/css/lib/jquery-ui.min.css">
-  <link rel="stylesheet" href="../assets/krds/css/plugin/swiper-bundle.min.css" type="text/css"  />
+  <link rel="stylesheet" href="../assets/krds/css/plugin/swiper-bundle.min.css" type="text/css" >
   <link rel="stylesheet" href="../assets/krds/css/common/common.css">
   <link rel="stylesheet" href="../assets/krds/css/component/component.css">
   <link rel="stylesheet" href="../assets/css/arko_common.css">
@@ -61,7 +62,8 @@
                 <div class="sch-form-wrap">
                   <div class="sch-input">
                     <input type="text" class="krds-input xlarge" id="searchWrdTotal" placeholder="인물,단체,작품 등 키워드를 입력하세요.">
-                    <button type="button" class="krds-btn icon xlarge ico-search" id="btn-search-total">
+                    <!-- 20261209 [감리웹접근성] 26p id 삭제 -->
+                    <button type="button" class="krds-btn icon xlarge ico-search">
                       <span class="sr-only">검색</span>
                       <i class="svg-icon ico-sch"></i>
                     </button>
@@ -129,7 +131,10 @@
           <div class="main-by-genre"> 
             <div class="main-tab-area">
               <ul>
-                <li class="active"><button type="button" class="btn-mn-genre">전체</button></li>
+                <li class="active">
+                  <button type="button" class="btn-mn-genre">전체</button>
+                  <span class="sr-only">선택됨</span><!-- 20261209 [감리웹접근성] 추가 -->
+                </li>
                 <li><button type="button" class="btn-mn-genre">문학</button></li>
                 <li><button type="button" class="btn-mn-genre">시각예술</button></li>
                 <li><button type="button" class="btn-mn-genre">연극·뮤지컬</button></li>
@@ -445,7 +450,10 @@
               <div class="main-notice__list">
                 <div class="main-tab-area">
                   <ul>
-                    <li class="active"><button type="button" class="btn-mn-genre">전체</button></li>
+                    <li class="active">
+                      <button type="button" class="btn-mn-genre">전체</button>
+                      <span class="sr-only">선택됨</span><!-- 20261209 [감리웹접근성] 추가 -->
+                    </li>
                     <li><button type="button" class="btn-mn-genre">공지</button></li>
                     <li><button type="button" class="btn-mn-genre">점검</button></li>
                     <li><button type="button" class="btn-mn-genre">안내</button></li>
@@ -632,10 +640,12 @@
       <div class="modal-content">
         <!-- modal title -->
         <div class="modal-header">
-          <h2 id="tit_modalURL" class="modal-title">
-            <div class="pop-logo">
+          <!-- 20261209 [감리웹접근성] 27p id수정 -->
+          <h2 id="tit_modalMainNoti" class="modal-title">
+            <!-- 20261209 [감리웹접근성] 30p span 변경 -->
+            <span class="pop-logo">
               <span class="sr-only">아르코예술기록원</span>
-            </div>
+            </span>
           </h2>
         </div>
         <!-- //modal title -->
