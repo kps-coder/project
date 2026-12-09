@@ -41,22 +41,34 @@
               <col style="width: auto;">
             </colgroup>
             <tbody>
+              <!-- 20261209 #1308 세로배치 수정 -->
               <tr>
                 <th scope="row"><label for="dasSelectTree">계층구조</label></th>
                 <td>
-                  <select class="das-select" id="dasSelectTree">
-                    <option>박서보 컬렉션</option>
-                  </select>
-                  <select class="das-select" id="dasSelectTree1">
-                    <option>전시자료 시리즈</option>
-                  </select>
-                  <select class="das-select" id="dasSelectTree2">
-                    <option>1985년 전시자료</option>
-                  </select>
-                  <select class="das-select" id="dasSelectTree3">
-                    <option>하위 폴더 일괄 조회</option>
-                  </select>
-                  <p class="sub-danger mt-xsmall">※ 컬렉션 선택은 필수입니다.</p>
+                  <div>
+                    <select class="das-select block" id="dasSelectTree">
+                      <option>박서보 컬렉션</option>
+                    </select>
+                    <p class="sub-danger mt-xsmall">※ 컬렉션 선택은 필수입니다.</p>
+                  </div>
+                  <div class="mt-xsmall">
+                    <select class="das-select block" id="dasSelectTree1">
+                      <option>전시자료 시리즈</option>
+                    </select>
+                  </div>
+                  <div class="mt-xsmall">
+                    <select class="das-select block" id="dasSelectTree2">
+                      <option>1985년 전시자료</option>
+                    </select>
+                  </div>
+                  <div class="mt-xsmall">
+                    <select class="das-select block" id="dasSelectTree3">
+                      <option>하위 폴더 일괄 조회</option>
+                    </select>
+                  </div>
+                  <div class="mt-xsmall">
+                    <button type="button" class="btn-secondary green">기록물 불러오기</button>
+                  </div>                  
                 </td>
               </tr>
               <tr>
