@@ -12,7 +12,8 @@
   <meta name="description" content="아르코예술기록원, 한국예술디지털아카이브, 한국근현대예술사 구술채록사업, 공연영상화사업, 예술 아카이빙 교육사업, 원 테이블">
 
   <!-- css -->
-  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-gov-dynamic-subset.min.css" />
+  <!-- 20261209 [감리웹접근성] 31p krds 제공 소스이지만 html 오류로 as="style" 삭제 -->
+  <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-gov-dynamic-subset.min.css">
 
   <link rel="stylesheet" href="../assets/css/lib/jquery-ui.min.css">
   <link rel="stylesheet" href="../assets/krds/css/common/common.css">
@@ -154,9 +155,10 @@
                             <em>신청 접수, 승인 ·반려 등 처리 상태를 알려드립니다.</em>
                           </td>
                           <td class="ac">
+                            <!-- 20261209 [감리웹접근성] 23p 레이블 추가 -->
                             <span class="krds-form-toggle-switch xlarge">
                               <input type="checkbox" id="switch" checked>
-                              <label for="switch"><span class="switch-toggle"><i></i></span></label>
+                              <label for="switch"><span class="switch-toggle"><i></i></span><span class="sr-only">열람 신청 알림 - 알림받기</span></label>
                             </span>
                           </td>
                         </tr>
@@ -166,9 +168,10 @@
                             <em>예약 완료 및 이용 예정 일정을 알려드립니다.</em>
                           </td>
                           <td class="ac">
+                            <!-- 20261209 [감리웹접근성] 23p 레이블 추가 -->
                             <span class="krds-form-toggle-switch xlarge">
                               <input type="checkbox" id="switch1" checked>
-                              <label for="switch1"><span class="switch-toggle"><i></i></span></label>
+                              <label for="switch1"><span class="switch-toggle"><i></i></span><span class="sr-only">예약 알림 - 알림받기</span></label>
                             </span>
                           </td>
                         </tr>
@@ -178,9 +181,10 @@
                             <em>즐겨찾기 한 자료·컬렉션과 관련된 새로운 정보를 알려드립니다.</em>
                           </td>
                           <td class="ac">
+                            <!-- 20261209 [감리웹접근성] 23p 레이블 추가 -->
                             <span class="krds-form-toggle-switch xlarge">
                               <input type="checkbox" id="switch2">
-                              <label for="switch2"><span class="switch-toggle"><i></i></span></label>
+                              <label for="switch2"><span class="switch-toggle"><i></i></span><span class="sr-only">관심 자료 알림 - 알림받기</span></label>
                             </span>
                           </td>
                         </tr>
@@ -190,9 +194,10 @@
                             <em>관심 분야 기반의 추천 콘텐츠 정보를 알려드립니다</em>
                           </td>
                           <td class="ac">
+                            <!-- 20261209 [감리웹접근성] 23p 레이블 추가 -->
                             <span class="krds-form-toggle-switch xlarge">
                               <input type="checkbox" id="switch3" checked>
-                              <label for="switch3"><span class="switch-toggle"><i></i></span></label>
+                              <label for="switch3"><span class="switch-toggle"><i></i></span><span class="sr-only">추천 콘텐츠 알림 - 알림받기</span></label>
                             </span>
                           </td>
                         </tr>
