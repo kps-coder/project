@@ -12,7 +12,8 @@
   <meta name="description" content="아르코예술기록원, 한국예술디지털아카이브, 한국근현대예술사 구술채록사업, 공연영상화사업, 예술 아카이빙 교육사업, 원 테이블">
 
   <!-- css -->
-  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-gov-dynamic-subset.min.css" />
+  <!-- 20261209 [감리웹접근성] 31p krds 제공 소스이지만 html 오류로 as="style" 삭제 -->
+  <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-gov-dynamic-subset.min.css">
 
   <link rel="stylesheet" href="../assets/css/lib/jquery-ui.min.css">
   <link rel="stylesheet" href="../assets/krds/css/common/common.css">
@@ -146,6 +147,7 @@
                       </div>
                     </div>
                     <!-- accordion -->
+                     <!-- 20261209 [웹접근성] section 변경 및 h3 추가 -->
                     <div class="krds-accordion arko-qna-board">
                       <div class="accordion-item-head">
                         <span class="td-q-subject">제목</span>
@@ -165,13 +167,13 @@
                             </span>                            
                           </button>
                         </div>
-                        <div id="accordionCollapseSample01" class="accordion-collapse collapse" aria-labelledby="accordionHeaderSample01">
-                          
-                        </div>
+                        <section id="accordionCollapseSample01" class="accordion-collapse collapse" aria-labelledby="accordionHeaderSample01">
+                          <h3 class="sr-only">답변</h3>
+                        </section>
                       </div>
                       <div class="accordion-item">
                         <div class="accordion-header">
-                          <button type="button" id="accordionHeaderSample01" class="btn-accordion" aria-controls="accordionCollapseSample01">
+                          <button type="button" id="accordionHeaderSample02" class="btn-accordion" aria-controls="accordionCollapseSample02">
                             <span class="td-q-subject al">
                               <b>Q</b> 
                               <em>문의드립니다. 자료 열람은 어떻게 하는 걸까요?</em>
@@ -182,7 +184,8 @@
                             </span>                            
                           </button>
                         </div>
-                        <div id="accordionCollapseSample01" class="accordion-collapse collapse" aria-labelledby="accordionHeaderSample01">
+                        <section id="accordionCollapseSample02" class="accordion-collapse collapse" aria-labelledby="accordionHeaderSample02">
+                          <h3 class="sr-only">답변</h3>
                           <div class="accordion-body">
                             <!-- accordion contents -->
                             <p> 
@@ -204,11 +207,11 @@
                             </div>
                             <!-- //accordion contents -->
                           </div>
-                        </div>
+                        </section>
                       </div>
                       <div class="accordion-item">
                         <div class="accordion-header">
-                          <button type="button" id="accordionHeaderSample01" class="btn-accordion" aria-controls="accordionCollapseSample01" disabled>
+                          <button type="button" id="accordionHeaderSample03" class="btn-accordion" aria-controls="accordionCollapseSample03" disabled>
                             <span class="td-q-subject al">
                               <b>Q</b> 
                               <em>문의드립니다. 자료 열람은 어떻게 하는 걸까요?</em>
@@ -219,9 +222,9 @@
                             </span>                            
                           </button>
                         </div>
-                        <div id="accordionCollapseSample01" class="accordion-collapse collapse" aria-labelledby="accordionHeaderSample01">
-                          
-                        </div>
+                        <section id="accordionCollapseSample03" class="accordion-collapse collapse" aria-labelledby="accordionHeaderSample03">
+                          <h3 class="sr-only">답변</h3>
+                        </section>
                       </div>
                     </div>
                     <!-- //accordion -->
