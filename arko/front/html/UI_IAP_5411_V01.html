@@ -73,7 +73,17 @@
                 <section id="panel_login_01" aria-labelledby="tab_login_01" class="tab-conts active" data-quick-nav="false">
                   
                   <div class="map-area">
-                    <div id="daumRoughmapContainer1793067698952" class="root_daum_roughmap root_daum_roughmap_landing"></div>
+                    <!-- 20261210 [감리웹접근성] 14p 지도 이동 버튼 추가 -->
+                    <div class="map-img">
+                      <div id="daumRoughmapContainer1793067698952" class="root_daum_roughmap root_daum_roughmap_landing"></div>
+                      <div class="map-controls">
+                        <button type="button" class="btn-pan-up"><span class="sr-only">지도 위로 이동</span></button>
+                        <button type="button" class="btn-pan-down"><span class="sr-only">지도 아래로 이동</span></button>
+                        <button type="button" class="btn-pan-left"><span class="sr-only">지도 왼쪽으로 이동</span></button>
+                        <button type="button" class="btn-pan-right"><span class="sr-only">지도 오른쪽으로 이동</span></button>
+                      </div>
+                    </div>
+                    
                     <div class="map-info">
                       <p>서울 서초구 남부순환로 2406 예술의 전당 한가람디자인미술관 2층</p>
                       <p>아르코예술기록원</p>

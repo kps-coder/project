@@ -3084,6 +3084,47 @@ dl.video-recording-noti > dd > small {
   flex: 1;
 }
 
+.map-img {
+  position: relative;
+}
+.map-controls {
+  position: absolute;
+  z-index: 10;
+  top: var(--arko-contents-gap-medium);
+  right: 8px;
+  width: 7.2rem;
+  height: 7.2rem;
+  background: url(../img/intro/btn_map.svg) no-repeat center / contain;
+}
+
+.map-controls > button {
+  position: absolute;
+  display: block;
+  width: 2.4rem;
+  height: 2.4rem;
+}
+
+.btn-pan-up {
+  top:0;
+  left:50%;
+  transform: translateX(-50%);
+}
+.btn-pan-down {
+  bottom:0;
+  left:50%;
+  transform: translateX(-50%);
+}
+.btn-pan-left {
+  left:0;
+  top:50%;
+  transform: translateY(-50%);
+}
+.btn-pan-right {
+  right:0;
+  top:50%;
+  transform: translateY(-50%);
+}
+
 @media (max-width:767px) {
   .map-area {
     --map-info-font-size: 1.8rem;
