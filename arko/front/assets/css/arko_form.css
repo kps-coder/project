@@ -420,6 +420,28 @@
   background-color: var(--arko-primary-color);
 }
 
+.noti-search {
+  margin-left:auto;
+}
+.noti-search .input-group .krds-form-select {
+  width: 13.5rem;
+}
+
+@media (max-width:400px) {
+  .noti-search {
+    margin-left: 0;
+    flex: 0 0 100%;
+  }
+  .noti-search .input-group {
+    flex-direction: column;
+  }
+  .noti-search .input-group .krds-form-select,
+  .noti-search .input-group .search-sm{
+    width: 100%;
+    max-width: 100% !important;
+  }
+}
+
 /* 방문예약 달력 */
 .ui-widget {
   font-family: 'Pretendard GOV';

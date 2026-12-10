@@ -59,18 +59,15 @@
                   <b class="count">342,560</b>건
                 </div>
 
-                <div class="arko-board__sort"> 
+                <!-- 20261210 결함 #1313 간격조정 class 추가 및 구조 수정 -->
+                <div class="arko-board__sort noti-search"> 
                   <div class="input-group">
-                    <div class="form-conts">
-                      <div class="form-tit">
-                        <label for="sort_1" class="sr-only">정렬기준</label>
-                      </div>
-                      <!-- 20261209 [감리웹접근성] 25p title 수정 -->
-                      <select id="sort_1" class="krds-form-select medium" title="검색 구분" style="width: 10rem;">
-                        <option value="">제목</option>
-                        <option value="">내용</option>
-                      </select>
-                    </div>
+                    <!-- 20261209 [감리웹접근성] 25p title 수정 -->
+                    <select id="sort_1" class="krds-form-select medium" title="검색 구분">
+                      <option value="">제목+내용</option>
+                      <option value="">제목</option>
+                      <option value="">내용</option>
+                    </select>
                     <div class="search-sm">
                       <!-- 20261130 결함 #1182 title 추가 -->
                       <input type="text" id="recordedInterview" title="공지사항 검색어">
