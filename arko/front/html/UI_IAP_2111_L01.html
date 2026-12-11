@@ -12,7 +12,8 @@
   <meta name="description" content="아르코예술기록원, 한국예술디지털아카이브, 한국근현대예술사 구술채록사업, 공연영상화사업, 예술 아카이빙 교육사업, 원 테이블">
 
   <!-- css -->
-  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-gov-dynamic-subset.min.css" />
+  <!-- 20261209 [감리웹접근성] 30p krds 제공 소스이지만 html 오류로 as="style" 삭제 -->
+  <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-gov-dynamic-subset.min.css">
 
   <link rel="stylesheet" href="../assets/css/lib/jquery-ui.min.css">
   <link rel="stylesheet" href="../assets/krds/css/common/common.css">
@@ -23,6 +24,18 @@
   <script src="../assets/js/lib/jquery.js"></script>
   <script src="../assets/js/lib/jquery-ui.min.js"></script>
   <script src="../assets/krds/js/plugin/swiper-bundle.min.js"></script>
+
+  <style>
+    /* 20261211 행정렬 */
+    @media (min-width: 769px) {
+      .toggle--list .td-badge {width:10%;}
+      .toggle--list .td-subject {flex: 1;;}
+      .toggle--list .td-data-maker {width:20%}
+      .toggle--list .td-data-publisher {width: 12%;}
+      .toggle--list .td-data-location {width: 12%;}
+      .toggle--list .td-data-scope {width:12%}
+    }
+  </style>
 </head>
 <body>
   <div id="wrap" class="krds-scaled-layout">
@@ -130,7 +143,7 @@
                 </div>
                 <div class="sch-detail__row">
                   <dl class="sch-detail__column">
-                    <dt class="sch-detail__tit"><label for="select_1">인물</label></dt>
+                    <dt class="sch-detail__tit"><label for="select_1">소장처</label></dt>
                     <dd class="sch-detail__cont">
                       <div class="form-group">
                         <div class="form-conts">
@@ -202,6 +215,12 @@
                       </select>
                     </div>
                   </div>
+                  <select id="sort_2" class="krds-form-select medium" title="목록 표시 개수 선택">
+                    <option value="">10개씩 보기</option>
+                    <option value="">20개씩 보기</option>
+                    <option value="">50개씩 보기</option>
+                    <option value="">100개씩 보기</option>
+                  </select>
                 </div>
               </div>
 
@@ -213,142 +232,57 @@
               </div>
 
               <div class="arko-board-body">
-                <div class="arko-board-library">
-                  <ul>
-                    <li>
-                      <a href="#n" class="abl__title">"ABSCHIEDSLIED" für Kammerorchester</a>
-                      <div class="abl__info">
-                        <dl>
-                          <dt>저자</dt>
-                          <dd>백승우</dd>
-                        </dl>
-                        <dl>
-                          <dt>발행처</dt>
-                          <dd>수문당</dd>
-                        </dl>
-                        <dl>
-                          <dt>발행일자</dt>
-                          <dd>2001</dd>
-                        </dl>
-                        <dl>
-                          <dt>매체</dt>
-                          <dd>단행본</dd>
-                        </dl>
-                        <dl>
-                          <dt>서비스범위</dt>
-                          <dd>관내열람</dd>
-                        </dl>
-                        <dl>
-                          <dt>청구기호</dt>
-                          <dd>670.88 박57ㅇ c.2</dd>
-                        </dl>
-                        <dl>
-                          <dt>소장처</dt>
-                          <dd>아르코예술기록원</dd>
-                        </dl>
-                        <dl>
-                          <dt>소장위치</dt>
-                          <dd>열람실</dd>
-                        </dl>
-                      </div>
-                    </li>
-                    <li>
-                      <a href="#n" class="abl__title">"ABSCHIEDSLIED" für Kammerorchester ABSCHIEDSLIED" für Kammerorchester</a>
-                      <div class="abl__info">
-                        <dl>
-                          <dt>저자</dt>
-                          <dd>백승우</dd>
-                        </dl>
-                        <dl>
-                          <dt>발행처</dt>
-                          <dd>수문당</dd>
-                        </dl>
-                        <dl>
-                          <dt>발행일자</dt>
-                          <dd>2001</dd>
-                        </dl>
-                        <dl>
-                          <dt>매체</dt>
-                          <dd>단행본</dd>
-                        </dl>
-                        <dl>
-                          <dt>서비스범위</dt>
-                          <dd>관내열람</dd>
-                        </dl>
-                        <dl>
-                          <dt>청구기호</dt>
-                          <dd>670.88 박57ㅇ c.2</dd>
-                        </dl>
-                        <dl>
-                          <dt>소장처</dt>
-                          <dd>아르코예술기록원</dd>
-                        </dl>
-                        <dl>
-                          <dt>소장위치</dt>
-                          <dd>열람실</dd>
-                        </dl>
-                      </div>
-                    </li>
-                    <li>
-                      <a href="#n" class="abl__title">"ABSCHIEDSLIED" für Kammerorchester</a>
-                      <div class="abl__info">
-                        <dl>
-                          <dt>저자</dt>
-                          <dd>백승우</dd>
-                        </dl>
-                        <dl>
-                          <dt>발행처</dt>
-                          <dd>수문당</dd>
-                        </dl>
-                        <dl>
-                          <dt>발행일자</dt>
-                          <dd>2001</dd>
-                        </dl>
-                        <dl>
-                          <dt>매체</dt>
-                          <dd>단행본</dd>
-                        </dl>
-                        <dl>
-                          <dt>서비스범위</dt>
-                          <dd>관내열람</dd>
-                        </dl>
-                        <dl>
-                          <dt>청구기호</dt>
-                          <dd>670.88 박57ㅇ c.2</dd>
-                        </dl>
-                        <dl>
-                          <dt>소장처</dt>
-                          <dd>아르코예술기록원</dd>
-                        </dl>
-                        <dl>
-                          <dt>소장위치</dt>
-                          <dd>열람실</dd>
-                        </dl>
-                      </div>
-                    </li>
-                  </ul>
-
-                  <!-- 페이지네이션 -->
-                  <div class="arko-pagination">
-                    <div class="page-btns">
-                      <button type="button" class="page-first"><span class="sr-only">처음으로</span></button>
-                      <button type="button" class="page-prev"><span class="sr-only">이전</span></button>
-                    </div>                  
-
-                    <div class="page-links">
-                      <select id="select_page" class="krds-form-select medium" title="페이지 선택">
-                        <option value="">1</option>
-                        <option value="" selected>2</option>
-                      </select>
-                      <em>/</em>
-                      <span class="page-total">2</span>
-                    </div>
-
-                    <div class="page-btns">
-                      <button type="button" class="page-next"><span class="sr-only">다음</span></button>
-                      <button type="button" class="page-last"><span class="sr-only">마지막으로</span></button>
-                    </div>                  
-                  </div><!-- //페이지네이션 -->
+                <div class="arko-toggle-board toggle--list">
+                  <div class="tr tr--head pc-only">
+                    <span class="td-badge">매체</span>
+                    <span class="td-subject">제목</span>
+                    <span class="td-data-maker">저자</span>
+                    <span class="td-data-publisher">발행처</span>
+                    <span class="td-data-location">소장처</span>
+                    <span class="td-data-scope">서비스범위</span>         
+                  </div>
+                  <div class="tr">
+                    <span class="td-badge">
+                      <b class="sr-only">매체</b> 자료집
+                    </span>
+                    <a href="#n" class="td-subject al">
+                      <b class="sr-only">제목</b> 
+                      ()를 위한 무대 =한국문화예술위원회 인사미술공간. Turning the Stage Upside-Down
+                    </a>
+                    <span class="td-data-maker al">
+                      <b class="sr-only">저자</b> 참여작가: 강민숙, 유화수, 이완, 전시기획: 김사랑, 김태현, 한국문화예술위원회
+                    </span>
+                    <span class="td-data-publisher">
+                      <b class="sr-only">발행처</b> 한국문화예술위원회 인사미술공간
+                    </span>
+                    <span class="td-data-location">
+                      <b class="sr-only">소장처</b> 아르코미술관
+                    </span>
+                    <span class="td-data-scope">
+                      <b class="sr-only">서비스범위</b> 관내열람
+                    </span>             
+                  </div>
+                  <div class="tr">
+                    <span class="td-badge">
+                      <b class="sr-only">매체</b> 단행본
+                    </span>
+                    <a href="#n" class="td-subject al">
+                      <b class="sr-only">제목</b> 
+                      "ABSCHIEDSLIED" für Kammerorchester
+                    </a>
+                    <span class="td-data-maker al">
+                      <b class="sr-only">저자</b> 백승우,수문당,Paik, seungwoo,Soo Mun
+                    </span>
+                    <span class="td-data-publisher">
+                      <b class="sr-only">발행처</b> 한국문화예술위원회 인사미술공간
+                    </span>
+                    <span class="td-data-location">
+                      <b class="sr-only">소장처</b> 아르코미술관
+                    </span>
+                    <span class="td-data-scope">
+                      <b class="sr-only">서비스범위</b> 비공개
+                    </span>             
+                  </div>
                 </div>
               </div>              
             </div><!-- //arko-board-area -->
