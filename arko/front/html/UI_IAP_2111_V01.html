@@ -12,7 +12,8 @@
   <meta name="description" content="아르코예술기록원, 한국예술디지털아카이브, 한국근현대예술사 구술채록사업, 공연영상화사업, 예술 아카이빙 교육사업, 원 테이블">
 
   <!-- css -->
-  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-gov-dynamic-subset.min.css" />
+  <!-- 20261209 [감리웹접근성] 30p krds 제공 소스이지만 html 오류로 as="style" 삭제 -->
+  <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-gov-dynamic-subset.min.css">
 
   <link rel="stylesheet" href="../assets/css/lib/jquery-ui.min.css">
   <link rel="stylesheet" href="../assets/krds/css/common/common.css">
@@ -25,23 +26,16 @@
   <script src="../assets/krds/js/plugin/swiper-bundle.min.js"></script>
 
   <style>
-    @media (min-width:768px) {
-      .td-no {width: 8%;}
-      .td-copy {width: 12%;}
-      .td-code {width: 15%;}
-      .td-symbol {width: 12%;}
-      .td-location {width: 12%;}
-      .td-scope {width: 26%;}
-      .td-view {width: 15%;}
-    }    
-    @media (max-width:767px) {
-      .td-no,
-      .td-copy,
-      .td-code,
-      .td-symbol,
-      .td-location,
-      .td-scope,
-      .td-view {display: block; margin: 0 !important;}
+    @media (min-width: 769px) {
+      .toggle--list .td-kwonho {width:10%;}
+      .toggle--list .td-v-date {width:12%;}
+      .toggle--list .td-v-number {width:10%}
+      .toggle--list .td-v-sign {width: 10%;}
+      .toggle--list .td-v-copy {width: 10%;}
+      .toggle--list .td-v-location {flex:1;}
+      .toggle--list .td-v-scope {width:10%}
+      .toggle--list .td-v-view {width:10%}
+      .toggle--list .arko-btns {width:9%}
     }
   </style>
 </head>
@@ -67,7 +61,8 @@
         </div>
 
         <!-- 컨텐츠 영역 -->
-        <section class="arko-contents column">
+         <!-- 20261211 .column 삭제 -->
+        <section class="arko-contents">
           <div class="inner">
             <div class="left-cont">
               <div class="title-area">
@@ -93,9 +88,9 @@
                     </button>
                   </div>
                   <div class="btns">
-                    <button type="button" class="krds-btn medium primary open-modal" data-target="modalAdd">
+                    <!-- <button type="button" class="krds-btn medium primary open-modal" data-target="modalAdd">
                       담기
-                    </button>
+                    </button> -->
                   </div>
                 </div>
               </div>
@@ -124,12 +119,6 @@
                     </div>
                     <div class="d__tr">
                       <dl>
-                        <dt>표준번호</dt>
-                        <dd>ISBN 89-300-183809</dd>
-                      </dl>
-                    </div>
-                    <div class="d__tr">
-                      <dl>
                         <dt>매체분류</dt>
                         <dd>단행본</dd>
                       </dl>
@@ -137,13 +126,43 @@
                     <div class="d__tr">
                       <dl>
                         <dt>시기분류</dt>
-                        <dd>현대</dd>
+                        <dd>2020년대</dd>
+                      </dl>
+                    </div>
+                    <div class="d__tr">
+                      <dl>
+                        <dt>소장처</dt>
+                        <dd>아르코기록원</dd>
+                      </dl>
+                    </div>
+                    <div class="d__tr">
+                      <dl>
+                        <dt>서비스범위</dt>
+                        <dd>공개</dd>
+                      </dl>
+                    </div>
+                    <div class="d__tr">
+                      <dl>
+                        <dt>대등표제</dt>
+                        <dd>ABSCHIED</dd>
+                      </dl>
+                    </div>
+                    <div class="d__tr">
+                      <dl>
+                        <dt>표준번호</dt>
+                        <dd>ISBN 89-300-183809</dd>
                       </dl>
                     </div>
                     <div class="d__tr">
                       <dl>
                         <dt>언어</dt>
                         <dd>한국어</dd>
+                      </dl>
+                    </div>
+                    <div class="d__tr">
+                      <dl>
+                        <dt>참고URL</dt>
+                        <dd>https://www.daarts.co.kr</dd>
                       </dl>
                     </div>
                   </div>
@@ -159,8 +178,8 @@
                         <div class="detail-info-table">
                           <div class="d__tr">
                             <dl>
-                              <dt>대등표제</dt>
-                              <dd>ABSCHIEDSLIE</dd>
+                              <dt>권호</dt>
+                              <dd>텍스트OOO</dd>
                             </dl>
                           </div>
                           <div class="d__tr">
@@ -172,90 +191,355 @@
                           <div class="d__tr">
                             <dl>
                               <dt>참여진</dt>
-                              <dd>백승우</dd>
+                              <dd>작가,원작,번역(역),안무,지도,작사,작곡,각색,편곡,연출,기획,제작,지휘,연주,출연,감수,드라마투르그,예술감독,디자인,기술,커미셔너,심사위원,구술채록 연구원,촬영,기타 수행 인력</dd>
+                            </dl>
+                          </div>
+                          <div class="d__tr">
+                            <dl>
+                              <dt>크기</dt>
+                              <dd>31 cm</dd>
+                            </dl>
+                          </div>
+                          <div class="d__tr">
+                            <dl>
+                              <dt>분량</dt>
+                              <dd>1score(197p.)</dd>
                             </dl>
                           </div>
                           <div class="d__tr">
                             <dl>
                               <dt>딸림자료</dt>
-                              <dd>자료정보 텍스트</dd>
-                            </dl>
-                          </div>
-                          <div class="d__tr">
-                            <dl>
-                              <dt>반출상태</dt>
-                              <dd>반출가능</dd>
+                              <dd>딸림자료 텍스트 영역, 선택, 문자길이 최대 10,000byte 영역 고려딸림자료 텍스트 영역, 선택, 문자길이 최대 10,000byte 영역 고려딸림자료 텍스트 영역, 선택, 문자길이 10,000byte 영역</dd>
                             </dl>
                           </div>
                         </div>
 
                         <p class="detail-txt-box mt-large">
-                          내용정보 텍스트 자유롭게 입력합니다. 
+                          내용정보(5.1) 텍스트 자유롭게 입력합니다. 문자길이 최대 60,000byte 영역 고려 반주기 : For solo voices (SATB), chorus (SATB), and orchestra.
+                          Latin words also printed as text with English translation.
                         </p>
+                      </section>
 
-                        <h2 class="h2-title">소장위치 및 열람방법</h2>
-                        <div class="detail-info-table">
-                          <div class="d__tr">
-                            <dl>
-                              <dt>소장처</dt>
-                              <dd>아르코예술기록원</dd>
-                            </dl>
+                      <section class="tab-conts">
+                        <div class="title-flex-area">
+                          <h2 class="h2-title">연계 데이터</h2>
+                          <div class="btns">
+                            <a href="#n" class="krds-btn text small">
+                              <i class="svg-icon ico-help v-0"></i>
+                              도움말
+                            </a>                
                           </div>
-                          <div class="d__tr">
-                            <dl>
-                              <dt class="a-center">소장위치</dt>
-                              <dd>
-                                <span class="mr-large">자료실</span>
-                                <button type="button" class="krds-btn tertiary small">인쇄하기</button>
-                              </dd>
-                            </dl>
+                        </div>
+
+                        <div class="tab-sub-area">
+                          <div class="tab-sub">
+                            <ul role="tablist">
+                              <li id="tab_sub_01" role="tab" aria-selected="true" aria-controls="panel_sub_01" class="active">
+                                <button type="button" class="btn-tab-sub">인물 <i class="sr-only created"> 선택됨</i></button>
+                              </li>
+                              <li id="tab_sub_02" role="tab" aria-selected="false" aria-controls="panel_sub_02">
+                                <button type="button" class="btn-tab-sub">단체</button>
+                              </li>
+                              <li id="tab_sub_03" role="tab" aria-selected="false" aria-controls="panel_sub_03">
+                                <button type="button" class="btn-tab-sub">이벤트</button>
+                              </li>
+                              <li id="tab_sub_04" role="tab" aria-selected="false" aria-controls="panel_sub_04">
+                                <button type="button" class="btn-tab-sub">작품정보</button>
+                              </li>
+                            </ul>
                           </div>
-                          <div class="d__tr">
-                            <dl>
-                              <dt>서비스범위</dt>
-                              <dd>실물열람 : 관내열람 / 디지털원문 : 관외열람</dd>
-                            </dl>
+
+                          <div class="tab-sub-conts-wrap">
+                            <section id="panel_sub_01" aria-labelledby="tab_sub_01" class="tab-sub-conts active" data-quick-nav="false">
+                              <div class="krds-table-wrap">
+                                <table class="tbl col data" style="min-width: 100%;">
+                                  <caption>연계 데이터에 대한 표로 인물대표명, 직업유형, 생몰일자(출생일), 장르분류에 대한 내용으로 구성되어있다.</caption>
+                                  <colgroup>
+                                    <col style="width: 25%;" span="4">
+                                  </colgroup>
+                                  <thead>
+                                    <tr>
+                                      <th scope="col">인물대표명</th>
+                                      <th scope="col">직업유형</th>
+                                      <th scope="col">생몰일자(출생일)</th>
+                                      <th scope="col">장르분류</th>
+                                    </tr>
+                                  </thead>
+                                  <tbody>
+                                    <tr>
+                                      <td class="ac"><a href="#n">김수현</a></td>
+                                      <td class="ac">연출가</td>
+                                      <td class="ac">1942</td>
+                                      <td class="ac">연극</td>
+                                    </tr>
+                                  </tbody>
+                                </table>
+                              </div>
+                              <!-- 페이지네이션 -->
+                              <div class="arko-pagination">
+                                <div class="page-btns">
+                                  <button type="button" class="page-first"><span class="sr-only">처음으로</span></button>
+                                  <button type="button" class="page-prev"><span class="sr-only">이전</span></button>
+                                </div>                  
+
+                                <div class="page-links">
+                                  <select id="select_sub_page1" class="krds-form-select medium" title="페이지 선택">
+                                    <option value="">1</option>
+                                    <option value="" selected>2</option>
+                                  </select>
+                                  <em>/</em>
+                                  <span class="page-total">2</span>
+                                </div>
+
+                                <div class="page-btns">
+                                  <button type="button" class="page-next"><span class="sr-only">다음</span></button>
+                                  <button type="button" class="page-last"><span class="sr-only">마지막으로</span></button>
+                                </div>                  
+                              </div>
+                            </section>
+                            <section id="panel_sub_02" aria-labelledby="tab_sub_02" class="tab-sub-conts" data-quick-nav="false">
+                              <div class="krds-table-wrap">
+                                <table class="tbl col data" style="min-width: 100%;">
+                                  <caption>연계 데이터에 대한 표로 단체대표명, 단체유형, 존속일자(설립일), 장르분류에 대한 내용으로 구성되어있다.</caption>
+                                  <colgroup>
+                                    <col style="width: 25%;" span="4">
+                                  </colgroup>
+                                  <thead>
+                                    <tr>
+                                      <th scope="col">단체대표명</th>
+                                      <th scope="col">단체유형</th>
+                                      <th scope="col">존속일자(설립일)</th>
+                                      <th scope="col">장르분류</th>
+                                    </tr>
+                                  </thead>
+                                  <tbody>
+                                    <tr>
+                                      <td class="ac"><a href="#n">김수현</a></td>
+                                      <td class="ac">연출가</td>
+                                      <td class="ac">1942</td>
+                                      <td class="ac">연극</td>
+                                    </tr>
+                                  </tbody>
+                                </table>
+                              </div>
+                              <!-- 페이지네이션 -->
+                              <div class="arko-pagination">
+                                <div class="page-btns">
+                                  <button type="button" class="page-first"><span class="sr-only">처음으로</span></button>
+                                  <button type="button" class="page-prev"><span class="sr-only">이전</span></button>
+                                </div>                  
+
+                                <div class="page-links">
+                                  <select id="select_sub_page2" class="krds-form-select medium" title="페이지 선택">
+                                    <option value="">1</option>
+                                    <option value="" selected>2</option>
+                                  </select>
+                                  <em>/</em>
+                                  <span class="page-total">2</span>
+                                </div>
+
+                                <div class="page-btns">
+                                  <button type="button" class="page-next"><span class="sr-only">다음</span></button>
+                                  <button type="button" class="page-last"><span class="sr-only">마지막으로</span></button>
+                                </div>                  
+                              </div>
+                            </section>
+                            <section id="panel_sub_03" aria-labelledby="tab_sub_03" class="tab-sub-conts" data-quick-nav="false">
+                              <div class="krds-table-wrap">
+                                <table class="tbl col data" style="min-width: 100%;">
+                                  <caption>연계 데이터에 대한 표로 이벤트유형, 이벤트대표명, 기간(시작일),이벤트자/단체, 장르분류에 대한 내용으로 구성되어있다.</caption>
+                                  <colgroup>
+                                    <col style="width: 20%;" span="5">
+                                  </colgroup>
+                                  <thead>
+                                    <tr>
+                                      <th scope="col">이벤트유형</th>
+                                      <th scope="col">이벤트대표명</th>
+                                      <th scope="col">기간(시작일)</th>
+                                      <th scope="col">이벤트자/단체</th>
+                                      <th scope="col">장르분류</th>
+                                    </tr>
+                                  </thead>
+                                  <tbody>
+                                    <tr>
+                                      <td class="ac"><a href="#n">김수현</a></td>
+                                      <td class="ac">연출가</td>
+                                      <td class="ac">1942</td>
+                                      <td class="ac">이벤트자</td>
+                                      <td class="ac">연극</td>
+                                    </tr>
+                                  </tbody>
+                                </table>
+                              </div>
+                              <!-- 페이지네이션 -->
+                              <div class="arko-pagination">
+                                <div class="page-btns">
+                                  <button type="button" class="page-first"><span class="sr-only">처음으로</span></button>
+                                  <button type="button" class="page-prev"><span class="sr-only">이전</span></button>
+                                </div>                  
+
+                                <div class="page-links">
+                                  <select id="select_sub_page3" class="krds-form-select medium" title="페이지 선택">
+                                    <option value="">1</option>
+                                    <option value="" selected>2</option>
+                                  </select>
+                                  <em>/</em>
+                                  <span class="page-total">2</span>
+                                </div>
+
+                                <div class="page-btns">
+                                  <button type="button" class="page-next"><span class="sr-only">다음</span></button>
+                                  <button type="button" class="page-last"><span class="sr-only">마지막으로</span></button>
+                                </div>                  
+                              </div>
+                            </section>
+                            <section id="panel_sub_04" aria-labelledby="tab_sub_04" class="tab-sub-conts" data-quick-nav="false">
+                              <div class="krds-table-wrap">
+                                <table class="tbl col data" style="min-width: 100%;">
+                                  <caption>연계 데이터에 대한 표로 작품대표명, 창작일자, 창작자, 장르분류에 대한 내용으로 구성되어있다.</caption>
+                                  <colgroup>
+                                    <col style="width: 25%;" span="4">
+                                  </colgroup>
+                                  <thead>
+                                    <tr>
+                                      <th scope="col">작품대표명</th>
+                                      <th scope="col">창작일자</th>
+                                      <th scope="col">창작자</th>
+                                      <th scope="col">장르분류</th>
+                                    </tr>
+                                  </thead>
+                                  <tbody>
+                                    <tr>
+                                      <td class="ac"><a href="#n">김수현</a></td>
+                                      <td class="ac">연출가</td>
+                                      <td class="ac">1942</td>
+                                      <td class="ac">연극</td>
+                                    </tr>
+                                  </tbody>
+                                </table>
+                              </div>
+                              <!-- 페이지네이션 -->
+                              <div class="arko-pagination">
+                                <div class="page-btns">
+                                  <button type="button" class="page-first"><span class="sr-only">처음으로</span></button>
+                                  <button type="button" class="page-prev"><span class="sr-only">이전</span></button>
+                                </div>                  
+
+                                <div class="page-links">
+                                  <select id="select_sub_page4" class="krds-form-select medium" title="페이지 선택">
+                                    <option value="">1</option>
+                                    <option value="" selected>2</option>
+                                  </select>
+                                  <em>/</em>
+                                  <span class="page-total">2</span>
+                                </div>
+
+                                <div class="page-btns">
+                                  <button type="button" class="page-next"><span class="sr-only">다음</span></button>
+                                  <button type="button" class="page-last"><span class="sr-only">마지막으로</span></button>
+                                </div>                  
+                              </div>
+                            </section>
                           </div>
                         </div>
                       </section>
 
                       <section class="tab-conts">
                         <h2 class="h2-title">
-                          소장자료 
+                          소장위치 및 열람방법 
                           <small class="count">
                             <span>3</span>
                             <em>건</em>
                           </small>
                         </h2>
+                        <div class="arko-board-area">
+                          <div class="arko-board-head">
+                            <div class="arko-board__count"></div>
+
+                            <div class="arko-board__sort"> 
+                              <div class="form-tit">
+                                <label for="sort_1">정렬기준</label>
+                              </div>
+                              <select id="sort_1" class="krds-form-select medium" title="정렬기준 선택">
+                                <option value="">권호(오름차순)</option>
+                                <option value="">권호(내림차순)</option>
+                                <option value="">관리번호(오름차순)</option>
+                                <option value="">관리번호(내림차순)</option>
+                              </select>
+                            </div>
+                          </div>
+                        </div>
                         <!-- 목록 -->
-                        <div class="arko-toggle-board toggle--list">
+                        <div class="arko-toggle-board toggle--list board--mypage">
                           <!-- cell width는 내부 스타일에 100%로 정의(상단 style 참조) -->
                           <div class="tr tr--head pc-only">
-                            <span class="td-no">No</span>
-                            <span class="td-copy">복본정보</span>
-                            <span class="td-code">청구기호</span>
-                            <span class="td-symbol">별치기호</span>
-                            <span class="td-location">소장위치</span>
-                            <span class="td-scope">서비스범위</span>
-                            <span class="td-view">열람상세</span>       
+                            <span class="td-kwonho">권호</span>
+                            <span class="td-v-date">발행일자</span>
+                            <span class="td-v-number">관리번호</span>
+                            <span class="td-v-sign">별치기호</span>
+                            <span class="td-v-copy">복본정보</span>
+                            <span class="td-v-location">소장위치</span>
+                            <span class="td-v-scope">서비스범위</span>   
+                            <span class="td-v-view">열람상세</span>       
+                            <span class="arko-btns"></span>      
                           </div>
                           <div class="tr">
-                            <span class="td-no"><b>No.</b>1</span>
-                            <span class="td-copy"><b>복본정보</b>c.1</span>
-                            <span class="td-code"><b>청구기호</b>813. 박14ㄷ</span>
-                            <span class="td-symbol"><b>별치기호</b>-</span>
-                            <span class="td-location"><b>소장위치</b>자료실</span>
-                            <span class="td-scope"><b>서비스범위</b>관내열람 / 관외열람</span>
-                            <span class="td-view"><b>열람상세</b>이용가능</span>          
+                            <span class="td-kwonho">
+                              <b>권호</b> 제12권 3호
+                            </span>
+                            <span class="td-v-date">
+                              <b>발행일자</b> 2026-01-01
+                            </span>
+                            <span class="td-v-number">
+                              <b>관리번호</b> 813. 박14ㄷ
+                            </span>
+                            <span class="td-v-sign">
+                              <b>별치기호</b> 622.95 권65ㅇ
+                            </span>
+                            <span class="td-v-copy">
+                              <b>복본정보</b> 원본
+                            </span>
+                            <span class="td-v-location">
+                              <b>소장위치</b> 아르코예술기록원 / 자료실
+                            </span>
+                            <span class="td-v-scope">
+                              <b>서비스범위</b> 관내열람
+                            </span>   
+                            <span class="td-v-view">
+                              <b>열람상세</b> 텍스트입력
+                            </span>       
+                            <span class="arko-btns">
+                              <button type="button" class="krds-btn xsmall tertiary">인쇄</button>
+                            </span>         
                           </div>
                           <div class="tr">
-                            <span class="td-no"><b>No.</b>1</span>
-                            <span class="td-copy"><b>복본정보</b>c.1</span>
-                            <span class="td-code"><b>청구기호</b>813. 박14ㄷ</span>
-                            <span class="td-symbol"><b>별치기호</b>-</span>
-                            <span class="td-location"><b>소장위치</b>자료실</span>
-                            <span class="td-scope"><b>서비스범위</b>관내열람 / 관외열람</span>
-                            <span class="td-view"><b>열람상세</b>이용가능</span>          
+                            <span class="td-kwonho">
+                              <b>권호</b> 제12권 3호
+                            </span>
+                            <span class="td-v-date">
+                              <b>발행일자</b> 2026-01-01
+                            </span>
+                            <span class="td-v-number">
+                              <b>관리번호</b> 813. 박14ㄷ
+                            </span>
+                            <span class="td-v-sign">
+                              <b>별치기호</b> 622.95 권65ㅇ
+                            </span>
+                            <span class="td-v-copy">
+                              <b>복본정보</b> 원본
+                            </span>
+                            <span class="td-v-location">
+                              <b>소장위치</b> 아르코예술기록원 / 자료실
+                            </span>
+                            <span class="td-v-scope">
+                              <b>서비스범위</b> 관내열람
+                            </span>   
+                            <span class="td-v-view">
+                              <b>열람상세</b> 텍스트입력
+                            </span>       
+                            <span class="arko-btns">
+                              <button type="button" class="krds-btn xsmall tertiary">인쇄</button>
+                            </span>         
                           </div>
                         </div>
 
@@ -289,7 +573,7 @@
               </div>
             </div>            
 
-            <div class="right-nav">
+            <!-- <div class="right-nav">
               <nav class="nav-tree">
                 <h2 class="tree-title">ABSCHIEDSLIED für Kammerorchester</h2>
                 <ul class="tree-list">
@@ -304,7 +588,7 @@
                   </li>
                 </ul>
               </nav>
-            </div>
+            </div> -->
           </div>          
         </section>
       </div>
