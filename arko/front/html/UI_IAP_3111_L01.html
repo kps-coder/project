@@ -387,7 +387,7 @@
       btnFilter.focus();
     });
 
-    // 기간 선택
+    // 기간 선택 - 20261209 접근성 수정 
     $(function () {
       const $slider = $('#periodSlider');
       const $start = $('#periodStart');
@@ -396,18 +396,14 @@
       const MIN = 1900;
       const MAX = 2026;
 
-
       /* --------------------------------
         Slider 생성
       -------------------------------- */
 
       $slider.slider({
-
         range: true,
-
         min: MIN,
         max: MAX,
-
         step: 1,
 
         values: [
@@ -416,30 +412,29 @@
         ],
 
         slide: function (event, ui) {
-
           // Slider → Input
           $start.val(ui.values[0]);
           $end.val(ui.values[1]);
 
           updateTooltip(ui.values);
+          updateAccessibility(ui.values);
         },
 
         change: function (event, ui) {
-
           // Slider → Input
           $start.val(ui.values[0]);
           $end.val(ui.values[1]);
 
           updateTooltip(ui.values);
+          updateAccessibility(ui.values);
         },
 
         create: function () {
-
           const values = $(this).slider('values');
 
           updateTooltip(values);
+          updateAccessibility(values);
         }
-
       });
 
 
@@ -448,7 +443,6 @@
       -------------------------------- */
 
       function updateTooltip(values) {
-
         const $handles = $slider.find('.ui-slider-handle');
 
         $handles.eq(0).attr('data-value', values[0]);
@@ -457,30 +451,56 @@
 
 
       /* --------------------------------
+        접근성 설정
+      -------------------------------- */
+
+      function updateAccessibility(values) {
+        const $handles = $slider.find('.ui-slider-handle');
+
+        // 시작 연도 핸들
+        $handles.eq(0).attr({
+          'role': 'slider',
+          'aria-label': '시작 연도',
+          'aria-orientation': 'horizontal',
+          'aria-valuemin': MIN,
+          'aria-valuemax': values[1],
+          'aria-valuenow': values[0],
+          'aria-valuetext': values[0] + '년'
+        });
+
+        // 종료 연도 핸들
+        $handles.eq(1).attr({
+          'role': 'slider',
+          'aria-label': '종료 연도',
+          'aria-orientation': 'horizontal',
+          'aria-valuemin': values[0],
+          'aria-valuemax': MAX,
+          'aria-valuenow': values[1],
+          'aria-valuetext': values[1] + '년'
+        });
+      }
+
+
+      /* --------------------------------
         Input → Slider
       -------------------------------- */
 
       $start.on('change', function () {
-
         let start = parseInt($(this).val(), 10);
         let end = $slider.slider('values', 1);
-
 
         // 숫자가 아니면 기존 값 유지
         if (isNaN(start)) {
           start = $slider.slider('values', 0);
         }
 
-
         // 범위 제한
         start = Math.max(MIN, Math.min(start, MAX));
-
 
         // 시작값이 종료값보다 클 수 없음
         if (start > end) {
           start = end;
         }
-
 
         $(this).val(start);
 
@@ -489,26 +509,21 @@
 
 
       $end.on('change', function () {
-
         let start = $slider.slider('values', 0);
         let end = parseInt($(this).val(), 10);
-
 
         // 숫자가 아니면 기존 값 유지
         if (isNaN(end)) {
           end = $slider.slider('values', 1);
         }
 
-
         // 범위 제한
         end = Math.max(MIN, Math.min(end, MAX));
-
 
         // 종료값이 시작값보다 작을 수 없음
         if (end < start) {
           end = start;
         }
-
 
         $(this).val(end);
 
@@ -521,7 +536,6 @@
       -------------------------------- */
 
       $start.add($end).on('input', function () {
-
         this.value = this.value.replace(/[^0-9]/g, '');
       });
 
