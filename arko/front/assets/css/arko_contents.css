@@ -806,7 +806,7 @@
   }
   .td-btns > button {width: 100%;}
 
-  .web-DB-table .tr {
+  .web-DB-table .tr:not(.tr--head) {
     display: flex;
     flex-direction: column;
     gap: 2.4rem;
