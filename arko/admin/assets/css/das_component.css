@@ -247,6 +247,7 @@ button {
 .btn-primary {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 4px;
   height: var(--das-btn-height);
   padding-inline: var(--das-btn-padding-inline);
@@ -261,6 +262,7 @@ button {
 .btn-secondary {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 4px;
   height: var(--das-btn-height);
   padding-inline: var(--das-btn-padding-inline);
@@ -279,6 +281,7 @@ button {
 .btn-default {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 4px;
   height: var(--das-btn-height);
   padding-inline: var(--das-btn-padding-inline);
@@ -293,6 +296,7 @@ button {
 .btn-danger {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 4px;
   height: var(--das-btn-height);
   padding-inline: var(--das-btn-padding-inline);
@@ -336,6 +340,7 @@ button {
 .btn-cta-primary {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 4px;
   height: var(--das-btn-cta-height);
   padding-inline: var(--das-btn-padding-inline);
@@ -351,6 +356,7 @@ button {
 .btn-cta-secondary {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 4px;
   height: var(--das-btn-cta-height);
   padding-inline: var(--das-btn-padding-inline);
@@ -366,6 +372,7 @@ button {
 .btn-cta-default {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 4px;
   height: var(--das-btn-cta-height);
   padding-inline: var(--das-btn-padding-inline);
@@ -381,6 +388,7 @@ button {
 .btn-cta-danger {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 4px;
   height: var(--das-btn-cta-height);
   padding-inline: var(--das-btn-padding-inline);
