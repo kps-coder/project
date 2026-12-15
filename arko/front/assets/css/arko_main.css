@@ -314,7 +314,7 @@
 }
 
 .swiper-genre-in {
-  padding: var(--arko-main-section-gap-large) 0;
+  padding: var(--arko-main-section-gap-large) 0 0;
 }
 
 .btn-mn-genre {
@@ -485,7 +485,7 @@
 
 /* 원테이블 */
 .main-onetable {
-  --main-onetable-margin-top:22.5rem;
+  --main-onetable-margin-top:14rem;
   --main-onetable-info-dd-font-size:2.5rem;
   --main-onetable-info-txt-font-size:2.2rem;
   --main-onetable-info-txt-margin-top:7rem;
@@ -494,7 +494,7 @@
 }
 @media (max-width:768px) {
   .main-onetable {
-    --main-onetable-margin-top:3rem;
+    --main-onetable-margin-top:6rem;
     --main-onetable-info-dd-font-size:1.6rem;
     --main-onetable-info-txt-font-size:1.6rem;
     --main-onetable-info-txt-margin-top:3rem;
@@ -574,6 +574,27 @@
     text-align: right;
   }
 }
+
+/* 20261215 새버전 추가 */
+.main-onetable-wide {
+  margin-block: calc(var(--arko-main-section-padding-block) * 2);
+}
+
+.main-onetable-wide a {
+  display: block;
+}
+
+@media (max-width:767px) {
+  .main-onetable-wide {
+    background-color: transparent !important;
+  }
+  .main-onetable-wide .onetable-img-wide img {
+    display: block;
+    width: 100%;
+    border-radius: 70px 0 70px 0;
+  }
+}
+
 
 /* DA-Arts */
 .main-DA-Arts {
