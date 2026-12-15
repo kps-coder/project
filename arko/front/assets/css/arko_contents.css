@@ -1258,6 +1258,12 @@
   margin-top: var(--arko-contents-gap-xlarge);
 }
 
+.related-collection + .related-collection {
+  margin-top:var(--arko-contents-gap-large);
+  padding-top: var(--arko-contents-gap-large);
+  border-top:1px solid var(--arko-line-color-etc);
+}
+
 /* 관련소장물 게시판 */
 .related-material__item {
   display: flex;
