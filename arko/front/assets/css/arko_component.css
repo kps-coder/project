@@ -1593,3 +1593,8 @@ button {
     height: 12px;
   }
 }
+
+/* 스피너 */
+.arko-spinner {
+  position: fixed;
+}
