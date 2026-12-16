@@ -1597,4 +1597,5 @@ button {
 /* 스피너 */
 .arko-spinner {
   position: fixed;
+  z-index: 9999;
 }
