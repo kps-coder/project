@@ -387,3 +387,43 @@
     flex: 1;
   }
 }
+
+/* 20261216 앨범형 추가 */
+.search-result__list.type--thum {
+  display: flex;
+  gap: var(--arko-contents-gap-extra-large);
+  margin-bottom: 4rem;
+}
+.search-result__list.type--thum > li {
+  flex: 1;
+  margin-bottom: 0;
+  border: 1px solid var(--arko-line-color-etc);
+  border-radius: var(--arko-border-radius-default);
+}
+.search-thum-box {
+  display: block;
+}
+.search-thum-box .search-result__thum {
+  width: 100%;
+  max-width: 100%;
+}
+.search-thum-box .search-result__thum > img {
+  width: 100%;
+  object-fit: cover;
+  aspect-ratio: 322 / 311;
+  border-radius: var(--arko-border-radius-default) var(--arko-border-radius-default) 0 0;
+}
+.search-thum-box .search-result__info {
+  padding: var(--arko-contents-gap-medium);
+}
+.search-thum-box .sr__title {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--arko-contents-gap-medium);
+  margin-bottom:0;
+}
+@media (max-width:767px) {
+  .search-result__list.type--thum {
+    flex-direction: column;
+  }
+}
