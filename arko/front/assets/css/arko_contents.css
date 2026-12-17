@@ -950,7 +950,10 @@
 
 /* 계층 네비게이션 */
 .right-nav {
-  padding: 40px var(--arko-contents-gap-medium);  
+  padding: 0 var(--arko-contents-gap-medium) 40px;  
+}
+.nav-tree {
+  padding-top:40px;
 }
 
 @media (min-width: 1280px) {
@@ -965,6 +968,11 @@
     max-width: 324px;
     border-left:1px solid #7E818F;
     padding-inline: 40px;
+  }
+
+  .nav-tree {
+    position: sticky;
+    top:0;
   }
 }
 
