@@ -38,6 +38,12 @@
       .toggle--list .td-v-view {width:10%}
       .toggle--list .arko-btns {width:9%}
     }
+
+    @media (max-width:767px) {
+      .krds-table-wrap .tbl.tbl--records {
+        min-width: 1280px;
+      }
+    }
   </style>
 </head>
 <body>
@@ -234,6 +240,9 @@
                           <li id="tab_sub_04" role="tab" aria-selected="false" aria-controls="panel_sub_04">
                             <button type="button" class="btn-tab-sub">작품정보</button>
                           </li>
+                          <li id="tab_sub_05" role="tab" aria-selected="false" aria-controls="panel_sub_05">
+                            <button type="button" class="btn-tab-sub">기록물</button>
+                          </li>
                         </ul>
                       </div>
 
@@ -415,6 +424,67 @@
 
                             <div class="page-links">
                               <select id="select_sub_page4" class="krds-form-select medium" title="페이지 선택">
+                                <option value="">1</option>
+                                <option value="" selected>2</option>
+                              </select>
+                              <em>/</em>
+                              <span class="page-total">2</span>
+                            </div>
+
+                            <div class="page-btns">
+                              <button type="button" class="page-next"><span class="sr-only">다음</span></button>
+                              <button type="button" class="page-last"><span class="sr-only">마지막으로</span></button>
+                            </div>                  
+                          </div>
+                        </section>
+                        <section id="panel_sub_05" aria-labelledby="tab_sub_05" class="tab-sub-conts" data-quick-nav="false">
+                          <div class="krds-table-wrap">
+                            <table class="tbl col data tbl--records">
+                              <caption>연계 데이터에 기록물에 대한 표로 장르, 컬렉션, 제목, 참조코드, 생산일자, 매체, 서비스범위에 대한 내용으로 구성되어있다.</caption>
+                              <colgroup>
+                                <col style="width: 8%;">
+                                <col style="width: 20%;">
+                                <col style="width: auto;">
+                                <col style="width: 15%;">
+                                <col style="width: 10%;">
+                                <col style="width: 10%;">
+                                <col style="width: 10%;">
+                              </colgroup>
+                              <thead>
+                                <tr>
+                                  <th scope="col">장르</th>
+                                  <th scope="col">컬렉션</th>
+                                  <th scope="col">제목</th>
+                                  <th scope="col">참조코드</th>
+                                  <th scope="col">생산일자</th>
+                                  <th scope="col">매체</th>
+                                  <th scope="col">서비스범위</th>
+                                </tr>
+                              </thead>
+                              <tbody>
+                                <tr>
+                                  <td class="ac">문학</td>
+                                  <td class="ac">임성남 컬렉션</td>
+                                  <td class="al">
+                                    <a href="#">&lt;백조의 호수&gt; 공연사진</a>
+                                  </td>
+                                  <td class="ac">MC-KSM-02082</td>
+                                  <td class="ac">2026-01-01</td>
+                                  <td class="ac">사진</td>
+                                  <td class="ac">실물열람</td>
+                                </tr>
+                              </tbody>
+                            </table>
+                          </div>
+                          <!-- 페이지네이션 -->
+                          <div class="arko-pagination">
+                            <div class="page-btns">
+                              <button type="button" class="page-first"><span class="sr-only">처음으로</span></button>
+                              <button type="button" class="page-prev"><span class="sr-only">이전</span></button>
+                            </div>                  
+
+                            <div class="page-links">
+                              <select id="select_sub_page5" class="krds-form-select medium" title="페이지 선택">
                                 <option value="">1</option>
                                 <option value="" selected>2</option>
                               </select>

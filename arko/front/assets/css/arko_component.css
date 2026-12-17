@@ -437,6 +437,7 @@ button {
 .tab-sub > ul {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: .8rem;
 }
 
