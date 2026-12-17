@@ -1103,6 +1103,39 @@
   }
 }
 
+.tree-depth3 {
+  margin-bottom: var(--arko-contents-gap-medium);
+  padding-left: 4.2rem;
+}
+.tree-depth3 > li {
+  position: relative;
+  margin-block: var(--arko-contents-gap-xsmall);
+  padding-left:1.6rem;
+}
+.tree-depth3 > li::before {
+  position: absolute;
+  top: 6px;
+  left: 0;
+  content: '';
+  display: block;
+  width: 8px;
+  height: 10px;
+  border-left:1px solid #CCCCCC;
+  border-bottom:1px solid #CCCCCC;
+}
+.tree-depth3-link {
+  font-size: 1.6rem;
+  text-align: left;
+}
+.tree-depth3 > li.active::before {
+  border-color: #000;
+}
+.tree-depth3 > li.active .tree-depth3-link {
+  text-decoration: underline;
+  color: #000;
+  text-underline-offset: 3px;
+}
+
 /* 수집기록물 상세 */
 .arko-tab-scroll-style {
   gap: 0;
