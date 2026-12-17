@@ -1114,7 +1114,7 @@
 }
 .tree-depth3 > li::before {
   position: absolute;
-  top: 6px;
+  top: 4px;
   left: 0;
   content: '';
   display: block;
